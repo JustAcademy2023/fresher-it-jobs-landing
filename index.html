@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How Freshers Can Improve Their Chances of Getting IT Jobs</title>
+<meta name="description" content="Decode job listings, build proof, pick a role and prepare for interviews. A practical, interactive guide to IT jobs for freshers in India.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#17124a;--indigo:#2b21a8;--teal:#00c2a8;--sun:#ffc93c;--coral:#ff6b6b;--paper:#f6f5ff;--card:#fff;--muted:#5d5a85;--r:22px}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',system-ui,sans-serif;background:var(--paper);color:var(--ink);line-height:1.6}
+h1,h2,h3{font-family:'Bricolage Grotesque',system-ui,sans-serif;line-height:1.1;letter-spacing:-.02em}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+.wrap{max-width:1120px;margin:auto;padding:0 22px}
+header{position:sticky;top:0;z-index:20;background:rgba(246,245,255,.88);backdrop-filter:blur(10px);border-bottom:1px solid #e3e0fa}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;font:800 1.15rem 'Bricolage Grotesque';text-decoration:none}
+.logo i{width:34px;height:34px;border-radius:11px;background:linear-gradient(135deg,var(--indigo),var(--teal));display:grid;place-items:center;color:#fff;font-style:normal;font-size:1rem;transform:rotate(-6deg)}
+nav ul{display:flex;gap:22px;list-style:none;padding:0}
+nav a{text-decoration:none;font-weight:500;font-size:.95rem;color:var(--muted)}
+nav a:hover{color:var(--indigo)}
+.btn{display:inline-block;padding:13px 24px;border-radius:99px;font-weight:700;text-decoration:none;background:var(--sun);color:var(--ink);border:2px solid var(--ink);box-shadow:4px 4px 0 var(--ink);transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--ink)}
+.btn.alt{background:#fff}
+.hero{padding:64px 0 48px;display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center}
+.hero h1{font-size:clamp(2.3rem,5.4vw,4.1rem);font-weight:800}
+.hero h1 span{background:linear-gradient(transparent 62%,var(--sun) 62%)}
+.hero p.lead{font-size:1.15rem;color:var(--muted);margin:20px 0 28px;max-width:34em}
+.cta{display:flex;gap:14px;flex-wrap:wrap}
+.listing{background:var(--ink);color:#fff;border-radius:var(--r);padding:26px;position:relative;box-shadow:10px 10px 0 var(--teal);animation:rise .8s cubic-bezier(.2,.8,.2,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(26px) rotate(1.5deg)}}
+.listing h3{font-size:1.35rem}
+.listing small{color:#b9b4ff}
+.listing ul{list-style:none;padding:0;margin:18px 0 12px;display:grid;gap:10px}
+.req{width:100%;text-align:left;font:inherit;color:#fff;background:#262070;border:1.5px dashed #6d64e8;border-radius:14px;padding:12px 14px;cursor:pointer;display:flex;justify-content:space-between;gap:10px;align-items:center}
+.req b{font-size:.72rem;padding:3px 10px;border-radius:99px;background:#3a30b8;white-space:nowrap}
+.req.on{border-style:solid}
+.req.on.must{border-color:var(--teal)}.req.on.must b{background:var(--teal);color:var(--ink)}
+.req.on.learn{border-color:var(--sun)}.req.on.learn b{background:var(--sun);color:var(--ink)}
+.req.on.wish{border-color:var(--coral)}.req.on.wish b{background:var(--coral);color:var(--ink)}
+.hint{font-size:.9rem;color:#d7d4ff;min-height:3em}
+section{padding:60px 0}
+.head{max-width:640px;margin-bottom:34px}
+.head h2{font-size:clamp(1.8rem,3.8vw,2.7rem);margin-bottom:10px}
+.head p{color:var(--muted)}
+.check{display:grid;grid-template-columns:1fr 280px;gap:30px;align-items:start}
+.items{display:grid;gap:12px}
+.item{display:flex;gap:14px;align-items:flex-start;background:var(--card);border:2px solid #e3e0fa;border-radius:18px;padding:16px 18px;cursor:pointer;transition:border-color .2s,background .2s}
+.item input{accent-color:var(--indigo);width:22px;height:22px;margin-top:3px;flex:none}
+.item:has(input:checked){border-color:var(--teal);background:#e9fffb}
+.item strong{display:block}
+.item span{color:var(--muted);font-size:.93rem}
+.meter{background:var(--indigo);color:#fff;border-radius:var(--r);padding:26px;text-align:center;position:sticky;top:92px}
+.ring{--p:0;width:150px;height:150px;border-radius:50%;margin:0 auto 14px;background:conic-gradient(var(--sun) calc(var(--p)*1%),#4a40c9 0);display:grid;place-items:center;transition:background .3s}
+.ring div{width:112px;height:112px;border-radius:50%;background:var(--indigo);display:grid;place-items:center;font:800 2rem 'Bricolage Grotesque'}
+.meter p{font-size:.95rem;color:#d7d4ff}
+.tabs{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:20px}
+.tab{font:700 .95rem 'DM Sans';padding:11px 20px;border-radius:99px;border:2px solid var(--ink);background:#fff;cursor:pointer;color:var(--ink)}
+.tab[aria-selected=true]{background:var(--ink);color:#fff}
+.panel{background:#fff;border:2px solid var(--ink);border-radius:var(--r);padding:30px;display:grid;grid-template-columns:1.2fr 1fr;gap:28px;box-shadow:8px 8px 0 var(--sun)}
+.panel[hidden]{display:none}
+.panel h3{font-size:1.7rem;margin-bottom:10px}
+.panel p{color:var(--muted);margin-bottom:16px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;align-content:flex-start}
+.tags span{background:var(--paper);border:1.5px solid #d9d5fa;border-radius:99px;padding:6px 14px;font-size:.88rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.card{background:#fff;border-radius:var(--r);padding:26px;text-decoration:none;border:2px solid #e3e0fa;display:flex;flex-direction:column;gap:10px;transition:transform .2s,border-color .2s}
+.card:hover{transform:translateY(-5px);border-color:var(--indigo)}
+.card h3{font-size:1.25rem}
+.card p{color:var(--muted);font-size:.95rem;flex:1}
+.card em{font-style:normal;font-weight:700;color:var(--indigo)}
+.card:nth-child(4n+1){border-top:7px solid var(--teal)}.card:nth-child(4n+2){border-top:7px solid var(--sun)}
+.card:nth-child(4n+3){border-top:7px solid var(--coral)}.card:nth-child(4n){border-top:7px solid var(--indigo)}
+.band{background:var(--indigo);color:#fff;border-radius:34px;padding:52px 30px;text-align:center}
+.band h2{font-size:clamp(1.8rem,4vw,2.8rem);margin-bottom:12px}
+.band p{color:#d7d4ff;max-width:560px;margin:0 auto 26px}
+footer{background:var(--ink);color:#cfcbff;padding:44px 0 30px;margin-top:40px}
+.fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:30px}
+footer h4{color:#fff;margin-bottom:10px;font-family:'Bricolage Grotesque'}
+footer a{display:block;text-decoration:none;padding:3px 0;font-size:.94rem}
+footer a:hover{color:var(--sun)}
+.fine{border-top:1px solid #3a3480;margin-top:28px;padding-top:18px;font-size:.85rem}
+@media(max-width:860px){.hero,.check,.panel,.fgrid{grid-template-columns:1fr}nav ul{display:none}.meter{position:static}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="logo" href="#top"><i>IT</i>Fresher Field Guide</a>
+<nav aria-label="Main"><ul><li><a href="#decode">Decode</a></li><li><a href="#ready">Readiness</a></li><li><a href="#roles">Roles</a></li><li><a href="#learn">Learn</a></li><li><a href="#reads">Reads</a></li></ul></nav>
+<a class="btn" href="https://www.justacademy.co/register-for-course-demo" target="_blank" rel="noopener">Book a free demo</a>
+</div></header>
+
+<main id="top">
+<div class="wrap hero">
+<div>
+<h1>Nobody hired you yet because they <span>cannot see you</span>.</h1>
+<p class="lead">How freshers can improve their chances of getting IT jobs: read listings like a hiring manager, build proof people can open, and walk into interviews with stories instead of memorised lines.</p>
+<div class="cta"><a class="btn" href="#decode">Decode a job listing</a><a class="btn alt" href="https://www.justacademy.co/blog-detail/how-freshers-can-improve-their-chances-of-getting-it-jobs" target="_blank" rel="noopener">Read the full guide</a></div>
+</div>
+<div class="listing" id="decode" aria-label="Interactive job listing">
+<small>Hiring now · Hyderabad</small>
+<h3>Junior Web Developer</h3>
+<ul>
+<li><button class="req" data-t="must" data-h="Core requirement. Show it in a project and be ready to explain it.">JavaScript and basic React <b>tap me</b></button></li>
+<li><button class="req" data-t="learn" data-h="Learnable. Teams often train juniors on tools like this.">Familiarity with Git <b>tap me</b></button></li>
+<li><button class="req" data-t="wish" data-h="A wish, not a wall. Strong projects often outweigh the years.">2+ years of experience <b>tap me</b></button></li>
+<li><button class="req" data-t="learn" data-h="Learnable. Awareness helps, mastery is not expected on day one.">Exposure to cloud tools <b>tap me</b></button></li>
+</ul>
+<p class="hint" id="hint" aria-live="polite">Tap each requirement to see how hiring teams usually treat it.</p>
+</div>
+</div>
+
+<section id="ready"><div class="wrap">
+<div class="head"><h2>How visible are you right now?</h2><p>Tick what is already true. Be honest, nobody is watching but your future self.</p></div>
+<div class="check">
+<div class="items" id="items">
+<label class="item"><input type="checkbox"><div><strong>I picked one lane for now</strong><span>Development, testing or data. Depth beats a long list of half learned tools.</span></div></label>
+<label class="item"><input type="checkbox"><div><strong>I built something a stranger can open</strong><span>A live link or a public repository with screenshots.</span></div></label>
+<label class="item"><input type="checkbox"><div><strong>My resume is one page and matches the listing</strong><span>Skills and projects first, specific outcomes over adjectives.</span></div></label>
+<label class="item"><input type="checkbox"><div><strong>I can explain a bug I fixed</strong><span>Stories about mistakes sound more employable than perfect definitions.</span></div></label>
+<label class="item"><input type="checkbox"><div><strong>Someone experienced reviewed my work</strong><span>A mentor, trainer or senior who gave honest feedback.</span></div></label>
+<label class="item"><input type="checkbox"><div><strong>I track every application I send</strong><span>Dates, skills asked, replies. Patterns appear fast.</span></div></label>
+</div>
+<aside class="meter"><div class="ring" id="ring"><div id="pct">0%</div></div><p id="msg">Start ticking to see your visibility score.</p></aside>
+</div></div></section>
+
+<section id="roles"><div class="wrap">
+<div class="head"><h2>Three doorways, three kinds of people</h2><p>IT is not one job. Pick the doorway that fits how you think.</p></div>
+<div class="tabs" role="tablist">
+<button class="tab" role="tab" aria-selected="true" data-p="p1">Builder</button>
+<button class="tab" role="tab" aria-selected="false" data-p="p2">Quality</button>
+<button class="tab" role="tab" aria-selected="false" data-p="p3">Data</button>
+</div>
+<div class="panel" id="p1"><div><h3>Software developer jobs for freshers</h3><p>Frontend, backend and full stack roles. Expect small features, bug fixes and plenty of code review comments, which are free education.</p><a class="btn" href="https://www.justacademy.co/course-detail/hyderabad/javascript-training-in-hyderabad" target="_blank" rel="noopener">Explore JavaScript training</a></div><div class="tags"><span>JavaScript</span><span>React</span><span>Node</span><span>Git</span><span>Fresher developer jobs</span><span>Software engineer fresher</span></div></div>
+<div class="panel" id="p2" hidden><div><h3>Software testing jobs for freshers</h3><p>Start with manual testing to learn how products break, then move into automation testing where scripting skills raise your growth curve.</p><a class="btn" href="https://www.justacademy.co/course-detail/hyderabad/selenium-training-in-hyderabad" target="_blank" rel="noopener">Explore Selenium training</a></div><div class="tags"><span>Manual testing</span><span>Selenium</span><span>Test cases</span><span>SQL</span><span>QA tester jobs</span><span>Automation testing jobs</span></div></div>
+<div class="panel" id="p3" hidden><div><h3>Data and analytics starter roles</h3><p>For people who love patterns and questions. Spreadsheets, SQL and a visual tool will carry you surprisingly far.</p><a class="btn" href="https://www.justacademy.co/job-bootcamp-detail/hyderabad/data-analytics-bootcamp-in-hyderabad-online-live-training-with-real-world-projects" target="_blank" rel="noopener">See the analytics bootcamp</a></div><div class="tags"><span>Excel</span><span>SQL</span><span>Dashboards</span><span>Python basics</span><span>Entry level IT jobs</span></div></div>
+</div></section>
+
+<section id="learn"><div class="wrap">
+<div class="head"><h2>Learn with live feedback, then build in public</h2><p>Live interactive sessions, instructor led teaching and mentor led reviews shorten the road from tutorial to hireable portfolio.</p></div>
+<div class="grid">
+<a class="card" href="https://www.justacademy.co/job-bootcamp-detail/hyderabad/mern-stack-developer-bootcamp-in-hyderabad-full-stack-web-development-training-with-placement" target="_blank" rel="noopener"><h3>MERN Stack Developer Bootcamp</h3><p>Build full stack projects from first screen to last with mentor feedback and placement support.</p><em>View bootcamp</em></a>
+<a class="card" href="https://www.justacademy.co/job-bootcamp-detail/hyderabad/data-analytics-bootcamp-in-hyderabad-online-live-training-with-real-world-projects" target="_blank" rel="noopener"><h3>Data Analytics Bootcamp</h3><p>Live training on real world datasets, from cleaning to dashboards.</p><em>View bootcamp</em></a>
+<a class="card" href="https://www.justacademy.co/course-detail/hyderabad/selenium-training-in-hyderabad" target="_blank" rel="noopener"><h3>Selenium Training</h3><p>Move from manual checks to automation testing with guided practice.</p><em>View course</em></a>
+<a class="card" href="https://www.justacademy.co/course-detail/hyderabad/javascript-training-in-hyderabad" target="_blank" rel="noopener"><h3>JavaScript Training</h3><p>Master the language behind browsers, servers and modern frameworks.</p><em>View course</em></a>
+</div></div></section>
+
+<section id="reads"><div class="wrap">
+<div class="head"><h2>Keep reading</h2><p>Short, practical articles for every stage of the search.</p></div>
+<div class="grid">
+<a class="card" href="https://www.justacademy.co/blog-detail/how-freshers-can-improve-their-chances-of-getting-it-jobs" target="_blank" rel="noopener"><h3>How freshers can improve their chances of getting IT jobs</h3><p>The main guide behind this page.</p><em>Read article</em></a>
+<a class="card" href="https://www.justacademy.co/blog-detail/why-practical-projects-matter-more-than-certificates-in-it-jobs" target="_blank" rel="noopener"><h3>Why practical projects beat certificates</h3><p>What proof of work does that paper cannot.</p><em>Read article</em></a>
+<a class="card" href="https://www.justacademy.co/blog-detail/how-to-switch-careers-into-it-without-a-technical-background" target="_blank" rel="noopener"><h3>Switching into IT without a technical background</h3><p>A realistic path for career changers.</p><em>Read article</em></a>
+<a class="card" href="https://www.justacademy.co/blog-detail/what-recruiters-expect-from-freshers-entering-it-industry" target="_blank" rel="noopener"><h3>What recruiters expect from freshers</h3><p>The first five minutes, from the other side of the desk.</p><em>Read article</em></a>
+<a class="card" href="https://www.justacademy.co/blog-detail/top-it-certifications-that-help-freshers-get-jobs" target="_blank" rel="noopener"><h3>Top IT certifications for freshers</h3><p>Which ones support your profile and which are noise.</p><em>Read article</em></a>
+</div></div></section>
+
+<div class="wrap"><div class="band"><h2>Ready to be seen?</h2><p>Watch a live class, ask your questions and decide if the format suits you. No pressure, just a look inside.</p><div class="cta" style="justify-content:center"><a class="btn" href="https://www.justacademy.co/register-for-course-demo" target="_blank" rel="noopener">Register for a free demo</a><a class="btn alt" href="https://www.justacademy.co/download-general-brochure" target="_blank" rel="noopener">Download brochure</a></div></div></div>
+</main>
+
+<footer><div class="wrap"><div class="fgrid">
+<div><h4>Fresher Field Guide</h4><p>An educational landing page on getting your first IT job in India, built for freshers in Hyderabad and beyond.</p></div>
+<div><h4>Courses</h4><a href="https://www.justacademy.co/job-bootcamp-detail/hyderabad/mern-stack-developer-bootcamp-in-hyderabad-full-stack-web-development-training-with-placement" target="_blank" rel="noopener">MERN Stack Bootcamp</a><a href="https://www.justacademy.co/job-bootcamp-detail/hyderabad/data-analytics-bootcamp-in-hyderabad-online-live-training-with-real-world-projects" target="_blank" rel="noopener">Data Analytics Bootcamp</a><a href="https://www.justacademy.co/course-detail/hyderabad/selenium-training-in-hyderabad" target="_blank" rel="noopener">Selenium Training</a><a href="https://www.justacademy.co/course-detail/hyderabad/javascript-training-in-hyderabad" target="_blank" rel="noopener">JavaScript Training</a></div>
+<div><h4>Articles</h4><a href="https://www.justacademy.co/blog-detail/how-freshers-can-improve-their-chances-of-getting-it-jobs" target="_blank" rel="noopener">Main guide</a><a href="https://www.justacademy.co/blog-detail/why-practical-projects-matter-more-than-certificates-in-it-jobs" target="_blank" rel="noopener">Projects vs certificates</a><a href="https://www.justacademy.co/blog-detail/how-to-switch-careers-into-it-without-a-technical-background" target="_blank" rel="noopener">Career switch</a><a href="https://www.justacademy.co/blog-detail/what-recruiters-expect-from-freshers-entering-it-industry" target="_blank" rel="noopener">Recruiter expectations</a><a href="https://www.justacademy.co/blog-detail/top-it-certifications-that-help-freshers-get-jobs" target="_blank" rel="noopener">Certifications</a></div>
+</div><p class="fine">Free demo: <a style="display:inline" href="https://www.justacademy.co/register-for-course-demo" target="_blank" rel="noopener">register here</a> · Brochure: <a style="display:inline" href="https://www.justacademy.co/download-general-brochure" target="_blank" rel="noopener">download here</a></p></div></footer>
+
+<script>
+const hint=document.getElementById('hint');
+document.querySelectorAll('.req').forEach(b=>b.addEventListener('click',()=>{
+  const l={must:'Must have',learn:'Learnable',wish:'Wish list'}[b.dataset.t];
+  b.classList.add('on',b.dataset.t);b.querySelector('b').textContent=l;hint.textContent=b.dataset.h;
+}));
+const boxes=[...document.querySelectorAll('#items input')],ring=document.getElementById('ring'),pct=document.getElementById('pct'),msg=document.getElementById('msg');
+const lines=['Start ticking to see your visibility score.','A start. Pick one small habit this week.','Getting visible. Keep building.','Halfway there. Projects will lift this fast.','Strong profile. Polish and apply with purpose.','Almost there. One review away from interview ready.','Fully visible. Time to apply with confidence.'];
+boxes.forEach(b=>b.addEventListener('change',()=>{
+  const n=boxes.filter(x=>x.checked).length,p=Math.round(n/boxes.length*100);
+  ring.style.setProperty('--p',p);pct.textContent=p+'%';msg.textContent=lines[n];
+}));
+const tabs=document.querySelectorAll('.tab');
+tabs.forEach(t=>t.addEventListener('click',()=>{
+  tabs.forEach(x=>x.setAttribute('aria-selected',x===t));
+  document.querySelectorAll('.panel').forEach(p=>p.hidden=p.id!==t.dataset.p);
+}));
+</script>
+</body>
+</html>
